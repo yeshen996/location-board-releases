@@ -1,12 +1,13 @@
 {
-  "version": "1.1.9",
-  "releaseDate": "2026-11-05",
-  "releaseNotes": "1. 新增照片界面左右切换功能；\n2. 新增测距功能，现在用户可通过菜单功能按钮或快捷键（默认为D）直接在地形图上 \n    测量平面距离及高差，数据仅供临时参考；\n3. 部分UI调整；",
-  "downloadUrl": "https://github.com/yeshen996/location-board-releases/releases/download/v1.1.9/location-board-1.1.9.zip",
-  "downloadUrlGitee": "https://gitee.com/yeshen996/location-board-releases/releases/download/v1.1.9/location-board-1.1.9.zip",
-  "installerUrl": "https://github.com/yeshen996/location-board-releases/releases/download/v1.1.9/location-board-setup-1.1.9.exe",
-  "installerUrlGitee": "https://gitee.com/yeshen996/location-board-releases/releases/download/v1.1.9/location-board-setup-1.1.9.exe",
-  "sha256": "5b0f565ff9e9e8b716be7a545d94255251aff3fb4a3c0abd889e5f596d38f8d3",
-  "installerSha256": "5b0f565ff9e9e8b716be7a545d94255251aff3fb4a3c0abd889e5f596d38f8d3",
-  "updateMode": "forced"
+  "version": "1.2.0",
+  "releaseDate": "2026-12-14",
+  "releaseNotes": "1. 新增打印地形图功能；\n2. 修复了短位数塔位号识别不到的问题；",
+  "downloadUrl": "https://github.com/yeshen996/location-board-releases/releases/download/v1.2.0/location-board-1.2.0.zip",
+  "downloadUrlGitee": "https://gitee.com/yeshen996/location-board-releases/releases/download/v1.2.0/location-board-1.2.0.zip",
+  "installerUrl": "https://github.com/yeshen996/location-board-releases/releases/download/v1.2.0/location-board-setup-1.2.0.exe",
+  "installerUrlGitee": "https://gitee.com/yeshen996/location-board-releases/releases/download/v1.2.0/location-board-setup-1.2.0.exe",
+  "sha256": "e3fef8aa6762aca94f5d126130bcf6afa03fd2827a71950a257575a3b85a37ff",
+  "installerSha256": "e3fef8aa6762aca94f5d126130bcf6afa03fd2827a71950a257575a3b85a37ff",
+  "updateMode": "forced",
+  "minVersion": "1.2.0"
 }
