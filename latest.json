@@ -1,13 +1,13 @@
 {
-  "version": "1.2.0",
-  "releaseDate": "2026-12-14",
-  "releaseNotes": "1. 新增打印地形图功能；\n2. 修复了短位数塔位号识别不到的问题；",
-  "downloadUrl": "https://github.com/yeshen996/location-board-releases/releases/download/v1.2.0/location-board-1.2.0.zip",
-  "downloadUrlGitee": "https://gitee.com/yeshen996/location-board-releases/releases/download/v1.2.0/location-board-1.2.0.zip",
-  "installerUrl": "https://github.com/yeshen996/location-board-releases/releases/download/v1.2.0/location-board-setup-1.2.0.exe",
-  "installerUrlGitee": "https://gitee.com/yeshen996/location-board-releases/releases/download/v1.2.0/location-board-setup-1.2.0.exe",
-  "sha256": "e3fef8aa6762aca94f5d126130bcf6afa03fd2827a71950a257575a3b85a37ff",
-  "installerSha256": "e3fef8aa6762aca94f5d126130bcf6afa03fd2827a71950a257575a3b85a37ff",
+  "version": "1.2.1",
+  "releaseDate": "2026-12-16",
+  "releaseNotes": "1. 修复短位数塔号识别失败的问题；",
+  "downloadUrl": "https://github.com/yeshen996/location-board-releases/releases/download/v1.2.1/location-board-1.2.1.zip",
+  "downloadUrlGitee": "https://gitee.com/yeshen996/location-board-releases/releases/download/v1.2.1/location-board-1.2.1.zip",
+  "installerUrl": "https://github.com/yeshen996/location-board-releases/releases/download/v1.2.1/location-board-setup-1.2.1.exe",
+  "installerUrlGitee": "https://gitee.com/yeshen996/location-board-releases/releases/download/v1.2.1/location-board-setup-1.2.1.exe",
+  "sha256": "1bd5af388ed22c2e1895c22fa6e0de431179edfde7bc96607578bb9d4a2c94c0",
+  "installerSha256": "1bd5af388ed22c2e1895c22fa6e0de431179edfde7bc96607578bb9d4a2c94c0",
   "updateMode": "forced",
-  "minVersion": "1.2.0"
+  "minVersion": "1.2.1"
 }
