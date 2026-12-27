@@ -1,0 +1,61 @@
+{
+  "updatedAt": "2026-12-27T14:03:39.3779922+00:00",
+  "licenses": [
+    {
+      "username": "赵以铭",
+      "deviceId": "cbe5cfdf7c2118a9",
+      "duration": "3天试用",
+      "createdAt": "2026/9/21 ",
+      "expiresAt": "2026/9/24 "
+    },
+    {
+      "username": "马啸",
+      "deviceId": "834135257d112ec6",
+      "duration": "permanent",
+      "createdAt": "2026/10/9 ",
+      "expiresAt": "2100-01-01T00:00:00.000Z"
+    },
+    {
+      "username": "曲麟",
+      "deviceId": "cbe5cfdf7c2118a9",
+      "duration": "permanent",
+      "createdAt": "2026/10/9 ",
+      "expiresAt": "2100-01-01T00:00:00.000Z"
+    },
+    {
+      "username": "撖睿元",
+      "deviceId": "739b38465bd0f1bd",
+      "duration": "permanent",
+      "createdAt": "2026/10/12",
+      "expiresAt": "2100-01-01T00:00:00.000Z"
+    },
+    {
+      "username": "新笔记本",
+      "deviceId": "4cccebc9066927c4",
+      "duration": "permanent",
+      "createdAt": "2026/11/22",
+      "expiresAt": "2100-01-01T00:00:00.000Z"
+    },
+    {
+      "username": "马啸2",
+      "deviceId": "abdafc59b9abbcd3",
+      "duration": "permanent",
+      "createdAt": "2026/12/3 ",
+      "expiresAt": "2100-01-01T00:00:00.000Z"
+    },
+    {
+      "username": "张璐",
+      "deviceId": "cbe5cfdf7c2118a9",
+      "duration": "permanent",
+      "createdAt": "2026/12/14",
+      "expiresAt": "2100-01-01T00:00:00.000Z"
+    },
+    {
+      "username": "笔记本",
+      "deviceId": "625a46f3bf25b789",
+      "duration": "permanent",
+      "createdAt": "2026/12/21",
+      "expiresAt": "2100-01-01T00:00:00.000Z"
+    }
+  ]
+}
