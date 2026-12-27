@@ -1,7 +1,7 @@
 {
   "version": "1.2.1",
-  "releaseDate": "2026-12-16",
-  "releaseNotes": "1. 修复短位数塔号识别失败的问题；",
+  "releaseDate": "2026-12-27",
+  "releaseNotes": "定位看板：后台静默预下载更新包，完整兼容既有硬件激活码用户。",
   "downloadUrl": "https://github.com/yeshen996/location-board-releases/releases/download/v1.2.1/location-board-1.2.1.zip",
   "downloadUrlGitee": "https://gitee.com/yeshen996/location-board-releases/releases/download/v1.2.1/location-board-1.2.1.zip",
   "installerUrl": "https://github.com/yeshen996/location-board-releases/releases/download/v1.2.1/location-board-setup-1.2.1.exe",
@@ -9,5 +9,8 @@
   "sha256": "1bd5af388ed22c2e1895c22fa6e0de431179edfde7bc96607578bb9d4a2c94c0",
   "installerSha256": "1bd5af388ed22c2e1895c22fa6e0de431179edfde7bc96607578bb9d4a2c94c0",
   "updateMode": "forced",
+  "appDisabled": false,
+  "disabledVersions": [],
+  "disabledMessage": "",
   "minVersion": "1.2.1"
 }
